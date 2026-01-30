@@ -5,11 +5,28 @@ This project implements a **Discrete Event Simulation (DES)** model for a multi-
 
 ## Project Structure
 ```
-├── customer_service_simulation.py  # Main simulation implementation
-├── visualization_analysis.py       # Results visualization and analysis
-├── requirements.txt                # Python dependencies
-├── README.md                       # This file
-└── Simulation_Techniques_Portfolio.md  # Assignment brief
+simulation-techniques-des-customer-service/
+│
+├── README.md
+├── QUICK_START.md
+├── ASSIGNMENT_GUIDE.md
+├── REPORT_TEMPLATE.md
+├── Simulation_Techniques_Portfolio.md
+│
+├── customer_service_simulation.py
+├── visualization_analysis.py
+├── requirements.txt
+│
+├── customer_data_baseline.csv
+├── customer_data_peak_demand.csv
+├── customer_data_improvement.csv
+├── simulation_results.csv
+│
+├── visualizations/
+│   ├── overview_comparison.png
+│   ├── channel_performance.png
+│   ├── resource_utilization.png
+│   └── cost_benefit_analysis.png
 ```
 
 ## Features
@@ -173,7 +190,6 @@ The simulation generates all necessary data for the assignment:
 Academic use only - Part of BSc Computer Science coursework
 
 ## Author
-[Your Name]  
 BSc Computer Science and Digitisation  
 Module: Simulation Techniques  
 Date: January 2026
